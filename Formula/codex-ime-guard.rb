@@ -1,8 +1,8 @@
 class CodexImeGuard < Formula
   desc "IME guard for using Codex CLI Vim mode on macOS"
   homepage "https://github.com/ItsukiYoshida/codex-ime-guard"
-  url "https://github.com/ItsukiYoshida/codex-ime-guard/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f77ecbb6e2229009e3580c5bff2de8cb31e1a32c232afb172d1bc4484a3f156c"
+  url "https://github.com/ItsukiYoshida/codex-ime-guard/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "0dba0158e7cd106dc2fe0cb3e68364ca9c42d888edc40be3d12ccda3d3bbfb38"
   license "MIT"
 
   depends_on xcode: :build
